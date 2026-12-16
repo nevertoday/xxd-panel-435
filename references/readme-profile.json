@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 435｜Pale-Grid Silhouette: keeps the photo above and rebuilds below as a Swiss-grid poster on a pale same-hue ground. Subjects and objects become solid silhouettes, no interior lines, hard-edge fills, hairline rules, one shared ink, unequal modules, like specimens. The hue is the photo's main colour, mid-key, greyed, low contrast, calm and nostalgic. A large numeral counterweights the main shape, image and text match the blanks, margins hold marks off the edge, and blanks stay bare. English words, widely spaced, line the top; the title, from an object or place, sits by the shape with English and spec-card notes. The number starts fresh each poster. Text in any language; Chinese, when used, is simplified, with no reflective musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-435 or asks for a pale-grid silhouette or spec-card poster from a photo.",
+  "short_description": "浅格剪影：上半留着照片，下半把主体收成同色浅底上的实心剪影和规格小字",
+  "zh-CN": {
+    "name": "浅格剪影",
+    "tagline": "上半留照片，下半收成同色浅底上的实心剪影和规格小字。",
+    "look": "上半留着原照片的真实摄影风貌，主体、典型物件、光线和现场都在。下半换成同色相的浅底，把主体和典型物件几何地收成没有内部线条的实心剪影，硬边平涂，字、发丝细线和形共用同一墨色，压在浅底上，物件像标本嵌进格子里；色相取自照片的主色，锁在中调、含灰、深浅对比很弱的沉静怀旧里。发丝细线把下半切成大小不一的模块，大号编号和主形左右配重，图文和留白大致相当，四周留出匀齐页边，图文不碰边，空白处不加任何装饰。顶边疏排拉开字距的英文小词，主形旁边是从照片里的物件或地点取来的标题，并排英文，下面几行小字像商品规格卡上的注，编号每张另起，文字不限语种，用到中文时写简体，不写感悟，整页是克制而理性的瑞士式编辑安排。",
+    "traits": [
+      "同色浅底上的实心剪影",
+      "发丝细线切出的不等模块",
+      "大号编号与主形左右配重",
+      "中调含灰的弱对比",
+      "规格卡式小字与疏排英文"
+    ],
+    "good": [
+      "轮廓清楚的单件器物：烛台、藤椅、杯子、花瓶、自行车",
+      "姿态清楚的一只动物或一个人：骆驼、猫、戴草帽的人",
+      "能收成几块实心形的静物：干花、杯子和勺子、海边的一间小屋"
+    ],
+    "poor": [
+      "许多人挤在一起，或许多小东西叠在一起，剪影会糊成一块",
+      "要在形体里面画出五官、编织、纹理或内部线条",
+      "要再加一种墨色、空白处加装饰、字碰到边，或写下感悟"
+    ]
+  },
+  "en": {
+    "name": "Pale-Grid Silhouette",
+    "tagline": "Turns the subject into a solid silhouette on a pale same-hue grid, beside a large number and spec-card notes.",
+    "look": "The upper half keeps the photograph as it was taken: the subject, the typical objects, the light and the place all stay. The lower half switches to a pale ground of the same hue and geometrically reduces the subject and those objects to solid silhouettes with no interior lines, in hard-edge flat fills, so that the lettering, the hairline rules and the shapes share the same ink pressed on that ground, the objects set into the grid like specimens; the hue is taken from the photo's dominant colour and locked to a mid-key, greyed, muted tone with low contrast, calm and nostalgic. Hairline rules split the lower half into unequal modules, a large numeral and the main shape counterweight each other, image and text sit roughly equal to the empty space, even margins run around the page, nothing touches the edges, and nothing decorative is added to the blanks. Small English words are widely spaced along the top, a title taken from an object or place in the photo sits beside the main shape with English beside it, a few lines of small notes like a product spec card sit below, the number starts fresh each time, text may be in any language, Chinese is set in simplified characters when it is used, and there are no reflective musings, in a restrained, rational Swiss editorial arrangement.",
+    "traits": [
+      "Solid silhouette on a pale same-hue ground",
+      "Hairline rules and unequal modules",
+      "Large numeral balancing the main shape",
+      "Mid-key greyed low contrast",
+      "Spec-card notes and spaced English words"
+    ],
+    "good": [
+      "A single object with a clear outline: a candle holder, a cane chair, a cup, a vase, a bicycle",
+      "One animal or one person with a clear pose: a camel, a cat, a person in a straw hat",
+      "A few things that can become solid shapes: dried flowers, a cup and spoon, a small hut by the sea"
+    ],
+    "poor": [
+      "A crowd, or many small things piled together, since the silhouettes merge",
+      "Requests to draw a face, a weave, a texture or any interior line inside the shape",
+      "Requests for a second ink, decoration in the blanks, type that touches the edge, or reflective musings"
+    ]
+  },
+  "ja": {
+    "name": "淡い格子のシルエット",
+    "tagline": "上半分に写真を残し、下半分では被写体を同色の淡い格子の上の塗りつぶしの影にします。",
+    "look": "上半分は撮られたときの写真のままです。被写体、典型的な器物、光、その場が残ります。下半分は同じ色相の淡い地に替わり、被写体と典型的な器物を、内部に線のない塗りつぶしの影へ幾何的にまとめ、縁は硬く平らに塗ります。字と、髪の毛ほどの細い罫と、形は同じ墨色で淡い地に乗り、器物は標本のように格子へ収まります。色相は写真の主色から取り、中間調で灰みを帯び、同じ色の明暗を弱く抑えた、静かで懐かしい調子に固定します。髪の毛ほどの細線が下半分を大きさの違う区画に分け、大きな番号と主形が左右で釣り合い、図と文は余白とほぼ同じ分量です。周囲には揃った余白を残し、図も文も端に触れず、空きには飾りを足しません。上端には字間を広げた短い英語が並び、主形のそばには写真の器物か場所から取った題と英語が並び、その下に商品の仕様カードのような小さな注が数行入ります。番号は一枚ごとに新たに始まり、文字の言語は限らず、中国語を使うときは簡体字にし、感想は書きません。ページ全体は抑えた、理性的なスイスの編集組版です。",
+    "traits": [
+      "同色の淡い地に乗る塗りつぶしの影",
+      "髪ほどの細線で切った大小の区画",
+      "大きな番号と主形の左右の釣り合い",
+      "中間調で灰みのある弱い対比",
+      "仕様カードの小字と字間の広い英語"
+    ],
+    "good": [
+      "輪郭のはっきりした単体の器物：燭台、籐椅子、杯、花瓶、自転車",
+      "姿勢が読める一頭の動物か一人：ラクダ、猫、麦わら帽子の人",
+      "塗りつぶしの形にまとめられる静物：ドライフラワー、杯と匙、海辺の小さな小屋"
+    ],
+    "poor": [
+      "人が大勢いる、または小さな物が重なり合う写真（影が一塊になります）",
+      "顔、編み目、質感、形の内側の線を描きたい場合",
+      "墨色を足したい、空きに飾りを足したい、字を端に付けたい、感想を書きたい場合"
+    ]
+  },
+  "ko": {
+    "name": "옅은 격자 실루엣",
+    "tagline": "위에는 사진을 두고, 아래는 같은 색의 옅은 격자 위 꽉 찬 실루엣으로 바꿉니다.",
+    "look": "위쪽은 찍힌 그대로의 사진입니다. 주체와 전형적인 물건, 빛과 그 자리가 남습니다. 아래쪽은 같은 색상의 옅은 바닥으로 바뀌고, 주체와 전형적인 물건은 안쪽 선이 없는 꽉 찬 실루엣으로 기하적으로 줄어들며, 가장자리는 딱딱하게 평칠됩니다. 글자와 머리카락처럼 가는 선과 형태가 같은 먹색으로 옅은 바닥 위에 앉고, 물건은 표본처럼 격자에 들어갑니다. 색상은 사진의 주된 색에서 가져오고, 중간 톤에 잿빛을 띠며 같은 색의 명암을 약하게 잠가 차분하고 그리운 느낌으로 둡니다. 가는 선이 아래쪽을 크기가 다른 칸으로 나누고, 큰 번호와 주된 형태가 좌우로 균형을 이루며, 그림과 글이 차지하는 몫은 여백과 비슷합니다. 둘레에는 고른 여백이 있고 글과 형태는 끝에 닿지 않으며, 빈칸에는 장식을 넣지 않습니다. 위쪽 가장자리에는 자간을 넓힌 짧은 영어 단어가 놓이고, 주된 형태 옆에는 사진 속 물건이나 장소에서 가져온 제목과 영어가 나란히 있으며, 그 아래 몇 줄은 상품 규격 카드의 작은 주석 같습니다. 번호는 장마다 새로 시작하고, 글의 언어는 가리지 않으며, 중국어를 쓸 때는 간체로 쓰고, 감상을 적지 않습니다. 한 장은 절제되고 이성적인 스위스식 편집 배열입니다.",
+    "traits": [
+      "같은 색의 옅은 바닥에 앉은 꽉 찬 실루엣",
+      "머리카락처럼 가는 선으로 나눈 크기 다른 칸",
+      "큰 번호와 주된 형의 좌우 균형",
+      "중간 톤의 잿빛 약한 대비",
+      "규격 카드의 작은 글과 띄엄띄엄한 영어"
+    ],
+    "good": [
+      "윤곽이 분명한 물건 하나: 촛대, 등나무 의자, 컵, 꽃병, 자전거",
+      "자세가 읽히는 동물 한 마리 또는 사람 한 명: 낙타, 고양이, 밀짚모자를 쓴 사람",
+      "꽉 찬 형태로 모을 수 있는 정물: 말린 꽃, 컵과 숟가락, 바닷가의 작은 집"
+    ],
+    "poor": [
+      "사람이 많이 모였거나 작은 물건이 겹친 사진(실루엣이 한 덩어리가 됩니다)",
+      "얼굴, 엮인 결, 질감, 형태 안의 선을 그리고 싶은 경우",
+      "먹색을 더하거나, 빈칸에 장식을 넣거나, 글자를 끝에 붙이거나, 감상을 쓰고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "ظل الشبكة الفاتحة",
+    "tagline": "يبقي الصورة في الأعلى، ويحوّل الموضوع إلى صورة ظلية مصمتة على شبكة فاتحة من اللون نفسه.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت: الموضوع والأشياء المميزة والضوء والمكان. يتحول النصف السفلي إلى أرضية فاتحة من اللون نفسه، ويُختزل الموضوع وتلك الأشياء هندسياً إلى صور ظلية مصمتة بلا خطوط داخلية، بتعبئة مسطحة ذات حواف حادة، فيشترك الحرف والخط الرفيع كشعرة والشكل في الحبر نفسه مطبوعاً على الأرضية الفاتحة، وتستقر الأشياء في الشبكة كعيّنات؛ ويُؤخذ اللون من اللون الغالب في الصورة، ويُثبَّت في درجة وسطى مغبرة خافتة التباين، هادئة تستدعي الحنين. تقسم خطوط رفيعة كالشعر النصف السفلي إلى وحدات غير متساوية، ويوازن رقم كبير الشكل الرئيسي يميناً ويساراً، ويتقارب قدر الصورة والنص مع الفراغ، مع هوامش متساوية حول الصفحة، فلا يلمس حرف ولا شكل الحافة، ولا يُضاف زخرف إلى الفراغ. تتباعد كلمات إنجليزية قصيرة على الحافة العليا، وإلى جانب الشكل الرئيسي عنوان مأخوذ من شيء أو مكان في الصورة ومعه إنجليزية، وتحته أسطر صغيرة ككتابة بطاقة مواصفات، ويبدأ الرقم من جديد في كل مرة، والنص بأي لغة، والصينية حين تُستخدم تُكتب بالأحرف المبسطة، ومن دون خواطر تأملية، في ترتيب تحريري سويسري رصين وعقلاني.",
+    "traits": [
+      "صورة ظلية مصمتة على أرضية فاتحة من اللون نفسه",
+      "خطوط شعرية ووحدات غير متساوية",
+      "رقم كبير يوازن الشكل الرئيسي",
+      "درجة وسطى مغبرة ضعيفة التباين",
+      "حاشية بطاقة مواصفات وكلمات إنجليزية متباعدة"
+    ],
+    "good": [
+      "شيء واحد واضح المحيط: شمعدان، كرسي خيزران، فنجان، مزهرية، دراجة",
+      "حيوان واحد أو شخص واحد بوضع واضح: جمل، قطة، شخص بقبعة قش",
+      "أشياء قليلة تُجمع في أشكال مصمتة: زهور مجففة، فنجان وملعقة، كوخ صغير على البحر"
+    ],
+    "poor": [
+      "حشد من الناس، أو أشياء صغيرة متراكبة، إذ تندمج الصور الظلية",
+      "طلب رسم وجه أو نسيج أو ملمس أو خط داخل الشكل",
+      "طلب حبر ثانٍ، أو زخرفة في الفراغ، أو كتابة تلمس الحافة، أو خواطر تأملية"
+    ]
+  }
+}
