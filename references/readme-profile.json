@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 435｜Pale-Grid Silhouette: keeps the photo above and rebuilds below as a Swiss-grid poster on a pale same-hue ground. Subjects and objects become solid silhouettes, no interior lines, hard-edge fills, hairline rules, one shared ink, unequal modules, like specimens. The hue is the photo's main colour, mid-key, greyed, low contrast, calm and nostalgic. A large numeral counterweights the main shape, image and text match the blanks, margins hold marks off the edge, and blanks stay bare. English words, widely spaced, line the top; the title, from an object or place, sits by the shape with English and spec-card notes. The number starts fresh each poster. Text in any language; Chinese, when used, is simplified, with no reflective musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-435 or asks for a pale-grid silhouette or spec-card poster from a photo.",
-  "short_description": "浅格剪影：上半留着照片，下半把主体收成同色浅底上的实心剪影和规格小字",
+  "short_description": "单色剪影·瑞士网格分栏·商品规格单：上半留着照片，下半把主体收成同色浅底上的实心剪影和规格小字",
   "zh-CN": {
-    "name": "浅格剪影",
+    "name": "单色剪影·瑞士网格分栏·商品规格单",
+    "old_name": "浅格剪影",
+    "open": "左边立着大号编号，旁边是一块实心单色剪影。发丝细线划开格子，小字列着规格参数。",
+    "points": [
+      {
+        "title": "霞光拆成了底色和墨色",
+        "text": "海边散步那张，暗色乌云底下，海平线上方透出一带粉橘霞光。成品借来这抹暖色，调淡了铺底，压深了印人影和字。上下一暗一亮，靠同一支暖调接成了一张。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "涂成平块，步态倒显出来",
+        "text": "草原上的马那张，毛色、笼头和身后的小马驹都没画。三匹大马全涂成橄榄绿，马身叠着的地方切开一道浅缝。轮廓排开，马群前行的节奏跳了出来，照样认得出它们。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "大号编号和实心剪影块面大，负责抢眼；发丝细线和浅底退在后面，只管托底分格。写提示词时把粗重留给前两样，细线小字放轻就行。",
+    "trick_prompt": "瑞士网格单色海报，色相取自照片主色，浅底配同色系含灰深墨，字线形同色；主体画成实心剪影，配大号编号，发丝细线分栏排小字。",
+    "when": "身形好认又带配角物件的照片：窗边的人、草原上的马，或盘里的一束干花。",
     "tagline": "上半留照片，下半收成同色浅底上的实心剪影和规格小字。",
     "look": "上半留着原照片的真实摄影风貌，主体、典型物件、光线和现场都在。下半换成同色相的浅底，把主体和典型物件几何地收成没有内部线条的实心剪影，硬边平涂，字、发丝细线和形共用同一墨色，压在浅底上，物件像标本嵌进格子里；色相取自照片的主色，锁在中调、含灰、深浅对比很弱的沉静怀旧里。发丝细线把下半切成大小不一的模块，大号编号和主形左右配重，图文和留白大致相当，四周留出匀齐页边，图文不碰边，空白处不加任何装饰。顶边疏排拉开字距的英文小词，主形旁边是从照片里的物件或地点取来的标题，并排英文，下面几行小字像商品规格卡上的注，编号每张另起，文字不限语种，用到中文时写简体，不写感悟，整页是克制而理性的瑞士式编辑安排。",
     "traits": [
